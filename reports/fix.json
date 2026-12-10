@@ -1,0 +1,1633 @@
+{
+  "site": "https://besi.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/I-shape/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/assental/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/atap-galvalum/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/balustrademesh/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/bangku-taman-outdoor/",
+      "score": 56,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth"
+      ]
+    },
+    {
+      "url": "/begel/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/besi-as-s45c/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/besi-as-st42/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/besi-beton/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/besi-hollow-copy/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/besi-nako-ulir/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/besi-nako/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/bondek/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/bordes/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/cnp/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/expanded-metal/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/gantungan-baju/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/gridmesh/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/h-beam/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/hollow-galvalum/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/hollow-galvanis/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/hollow-hitam/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/hollow/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/inp/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/jangkauan/",
+      "score": 63,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title"
+      ]
+    },
+    {
+      "url": "/jilumesh/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/kanal-c-galvalum/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/kawat-bendrat/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/kontak/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/lampu/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/lemari-besi/",
+      "score": 56,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth"
+      ]
+    },
+    {
+      "url": "/meja-kursi/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/metalath/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/ornamesh/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/pagar-brc/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/pipa-galvanis/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/pipa-hitam-galvanis/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/pipa-hitam/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/pipa-schedule/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/pipa-seamless/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/pipa-stainless-steel/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/plain-steel-grating/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/plat-hitam-eser/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/plat-hitam/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/plat-kembang/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/plat-seng/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/plat-strip/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/plat/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/polos/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/rak/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/ranjang/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/reng-galvalum/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/serrated-steel-grating/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/siku/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/sofa/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/t-beam/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/tentang/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/ulir/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/unp/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/welded-las/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/wf/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/wiremesh/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/wp-json/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/1261/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/1496/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16933/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16934/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16935/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16936/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16937/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16938/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16939/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16940/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16941/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16942/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16954/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16955/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16956/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16957/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16958/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16959/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16960/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16961/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16962/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16963/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16974/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16975/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16976/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16977/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16978/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16979/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16980/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/16981/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/17358/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32722/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32723/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32724/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32725/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32755/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32756/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32757/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32767/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32821/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32822/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32823/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32824/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32825/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32826/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32901/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32908/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32909/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32910/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32911/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32912/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32913/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32914/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32915/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32916/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32917/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32918/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32989/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32993/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32994/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/32995/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/393/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/wp/v2/pages/517/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
